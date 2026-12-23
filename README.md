@@ -27,6 +27,14 @@ PythonSandbox/
 │   ├── output_refined_ai.step
 │   └── output_refined_ai.stl
 ├── mongodb_sample/
+├── reversi/
+│   ├── README.md
+│   ├── window_test.py
+│   ├── canvas_test.py
+│   ├── event_test.py
+│   ├── vectable_test.py
+│   ├── search_test.py
+│   └── Reversi.py
 ├── janken.py
 ├── fizzbuzz.py
 └── use_llm.py
@@ -43,6 +51,9 @@ PythonSandbox/
 ### アルゴリズムと改良テクニック（日経ソフトウェア 2023年5月号 連載）
 - [`janken.py`](./janken.py): if分岐をなくすじゃんけん勝敗判定アルゴリズム（`(user - computer + 3) % 3`）
 - [`fizzbuzz.py`](./fizzbuzz.py): if分岐をなくすFizzBuzzアルゴリズム（剰余・整数除算と書式指定文字列によるインデックスマッピング）
+
+### Pythonで「リバーシ」を作ろう Part 1（日経ソフトウェア 2023年5月号 特集5）
+- 📘 [`reversi/README.md`](./reversi/README.md)
 
 ### その他
 - [`use_llm.py`](./use_llm.py): LLM API試作スクリプト
