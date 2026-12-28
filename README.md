@@ -35,6 +35,10 @@ PythonSandbox/
 │   ├── vectable_test.py
 │   ├── search_test.py
 │   └── Reversi.py
+├── source_follower/
+│   ├── requirements.txt
+│   ├── source_follower.py
+│   └── output_waveform.png
 ├── janken.py
 ├── fizzbuzz.py
 └── use_llm.py
@@ -54,6 +58,9 @@ PythonSandbox/
 
 ### Pythonで「リバーシ」を作ろう Part 1（日経ソフトウェア 2023年5月号 特集5）
 - 📘 [`reversi/README.md`](./reversi/README.md)
+
+### アナログ回路シミュレーション (PySpice / ngspice)
+- [`source_follower/source_follower.py`](./source_follower/source_follower.py): MOSFET ソースフォロワ回路の過渡解析シミュレーションと入出力波形グラフ出力（[`requirements.txt`](./source_follower/requirements.txt) / `output_waveform.png`）
 
 ### その他
 - [`use_llm.py`](./use_llm.py): LLM API試作スクリプト
