@@ -217,3 +217,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 source_follower/output_waveform.png
+/photo_editor/outputs

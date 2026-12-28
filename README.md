@@ -39,6 +39,10 @@ PythonSandbox/
 │   ├── requirements.txt
 │   ├── source_follower.py
 │   └── output_waveform.png
+├── photo_editor/
+│   ├── photo_editor.py
+│   ├── samples/
+│   └── outputs/  # 実行時に自動生成（.gitignore対象）
 ├── janken.py
 ├── fizzbuzz.py
 └── use_llm.py
@@ -61,6 +65,9 @@ PythonSandbox/
 
 ### アナログ回路シミュレーション (PySpice / ngspice)
 - [`source_follower/source_follower.py`](./source_follower/source_follower.py): MOSFET ソースフォロワ回路の過渡解析シミュレーションと入出力波形グラフ出力（[`requirements.txt`](./source_follower/requirements.txt) / `output_waveform.png`）
+
+### Pythonで写真加工プログラムを作ろう（日経ソフトウェア 2023年5月号 特集6）
+- [`photo_editor/photo_editor.py`](./photo_editor/photo_editor.py): p.096〜p.111 のリスト1〜13（左右反転、波状旗変形・逆写像、モノクロ、明度加算、ガンマ補正、HSV変換［レトロ/ビビッド/セピア］、暖色/寒色フィルタとNumPy高速化、多重露光、ノイズ付加、平滑化フィルタ・モーションブラー）を一括実装。サンプル画像がない場合は `samples/` に自動生成し、結果を `outputs/`（`.gitignore` 対象）に保存
 
 ### その他
 - [`use_llm.py`](./use_llm.py): LLM API試作スクリプト
