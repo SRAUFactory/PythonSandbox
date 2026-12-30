@@ -43,6 +43,10 @@ PythonSandbox/
 │   ├── photo_editor.py
 │   ├── samples/
 │   └── outputs/  # 実行時に自動生成（.gitignore対象）
+├── pybullet_sim/
+│   ├── README.md
+│   ├── requirements.txt
+│   └── start.py
 ├── janken.py
 ├── fizzbuzz.py
 └── use_llm.py
@@ -68,6 +72,10 @@ PythonSandbox/
 
 ### Pythonで写真加工プログラムを作ろう（日経ソフトウェア 2023年5月号 特集6）
 - [`photo_editor/photo_editor.py`](./photo_editor/photo_editor.py): p.096〜p.111 のリスト1〜13（左右反転、波状旗変形・逆写像、モノクロ、明度加算、ガンマ補正、HSV変換［レトロ/ビビッド/セピア］、暖色/寒色フィルタとNumPy高速化、多重露光、ノイズ付加、平滑化フィルタ・モーションブラー）を一括実装。サンプル画像がない場合は `samples/` に自動生成し、結果を `outputs/`（`.gitignore` 対象）に保存
+
+### 『PyBullet』でロボットシミュレーション（日経クロステック連載）
+- 📘 [`pybullet_sim/README.md`](./pybullet_sim/README.md): macOS 向けの PyBullet 環境構築手順（`CFLAGS="-Dfdopen=fdopen"` 回避策含む）と各回の実行方法（[`requirements.txt`](./pybullet_sim/requirements.txt)）
+  - [`pybullet_sim/start.py`](./pybullet_sim/start.py): 第1回（Issue #11）GUI 接続・5 秒待機・切断を行う最小プログラム
 
 ### その他
 - [`use_llm.py`](./use_llm.py): LLM API試作スクリプト
