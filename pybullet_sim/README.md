@@ -11,8 +11,9 @@ pybullet_sim/
 ├── README.md
 ├── requirements.txt
 ├── start.py          # 第1回（Issue #11）: 最小のGUI起動プログラム
-├── racecar_teleop.py # 第2回（Issue #12）: クルマロボット表示・キーボード操縦
-└── venv/             # 専用仮想環境（.gitignore 対象）
+├── racecar_teleop.py        # 第2回（Issue #12）: クルマロボット表示・キーボード操縦
+├── inverted_pendulum_pid.py # 第3回（Issue #13）: PID制御による倒立振子
+└── venv/                    # 専用仮想環境（.gitignore 対象）
 ```
 
 ## 検証済み環境
@@ -93,10 +94,23 @@ python racecar_teleop.py
 > - キーボード入力を受け付けるには、PyBullet の GUI ウィンドウがアクティブ（フォーカスあり）な状態で操作してください。
 > - PyBullet GUI 標準ショートカット（`w`=ワイヤーフレーム、`s`=シャドウ、`a`=バウンディングボックス等）との衝突を防ぐため、スクリプト内で `p.configureDebugVisualizer(p.COV_ENABLE_KEYBOARD_SHORTCUTS, 0)` を設定しています。
 
+### 第3回: `inverted_pendulum_pid.py`（PID制御による倒立振子）
+
+`pybullet_data` 付属の `cartpole.urdf` を読み込み、台車・振子の初期モーターを無効化したうえで、角度 PID 制御＋台車位置・速度フィードバックによって倒立状態を維持・外乱復帰するサンプルです。
+
+```bash
+source venv/bin/activate
+python inverted_pendulum_pid.py
+```
+
+- 初期傾き: `0.15 rad`（約 8.6°）
+- 外乱: 開始 `5.0 秒` 後に `0.1 秒` 間、台車へ `25.0 N` の力を印加
+- 終了: `ESC` または `q`
+
 ## 関連 Issue（連載予定）
 
 - `#11`（第1回）: 環境構築と `start.py`
 - `#12`（第2回）: クルマロボットの表示とキーボード操縦（`racecar_teleop.py`）
-- `#13`（第3回）: PID制御による倒立振子（予定）
+- `#13`（第3回）: PID制御による倒立振子（`inverted_pendulum_pid.py`）
 - `#14`（第4回）: 四足歩行ロボットの「しゃがむ」動作制御（予定）
 - `#10`（第5回）: 四足歩行ロボットの歩行シミュレーション（予定）

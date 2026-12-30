@@ -47,7 +47,8 @@ PythonSandbox/
 │   ├── README.md
 │   ├── requirements.txt
 │   ├── start.py
-│   └── racecar_teleop.py
+│   ├── racecar_teleop.py
+│   └── inverted_pendulum_pid.py
 ├── janken.py
 ├── fizzbuzz.py
 └── use_llm.py
@@ -77,7 +78,8 @@ PythonSandbox/
 ### 『PyBullet』でロボットシミュレーション（日経クロステック連載）
 - 📘 [`pybullet_sim/README.md`](./pybullet_sim/README.md): macOS 向けの PyBullet 環境構築手順（`CFLAGS="-Dfdopen=fdopen"` 回避策含む）と各回の実行方法（[`requirements.txt`](./pybullet_sim/requirements.txt)）
   - [`pybullet_sim/start.py`](./pybullet_sim/start.py): 第1回（Issue #11）GUI 接続・5 秒待機・切断を行う最小プログラム
-  - [`pybullet_sim/racecar_teleop.py`](./pybullet_sim/racecar_teleop.py): 第2回（Issue #12）`racecar/racecar.urdf` の後輪駆動・キーボード操縦サンプル（矢印キー操作、`ESC`/`q` 終了）
+  - [`pybullet_sim/racecar_teleop.py`](./pybullet_sim/racecar_teleop.py): 第2回（Issue #12）`racecar/racecar.urdf` の後輪駆動・キーボード操縦サンプル（`WASD`/矢印キー操作、`ESC`/`q` 終了）
+  - [`pybullet_sim/inverted_pendulum_pid.py`](./pybullet_sim/inverted_pendulum_pid.py): 第3回（Issue #13）`cartpole.urdf` の PID 制御による倒立振子サンプル（外乱復帰・台車位置フィードバック付き）
 
 ### その他
 - [`use_llm.py`](./use_llm.py): LLM API試作スクリプト
